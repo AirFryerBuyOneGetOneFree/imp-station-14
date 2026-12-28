@@ -367,3 +367,17 @@
       min: 8
       max: 10
     emptyTilesOnly: true
+
+
+- type: entity # imp early upstream
+  id: JobDistributionError
+  parent: BaseGameRule
+  components:
+  - type: StationEvent
+    startAnnouncement: true
+    minimumPlayers: 25
+    weight: 3
+    duration: 1
+  - type: JobDistributionErrorRule
+    jobs:
+    - SecurityClown # temp
